@@ -56,11 +56,11 @@ for (let i = 2; i <= a; i++) {
 console.log("===========");
 
 // Soal 5
-let x = 20;
+let number = 15;
 let y = 0;
 let z = 1;
 
-for (let i = 0; i < x; i++) {
+for (let i = 0; i < number; i++) {
   console.log(y);
   let lanjut = y + z;
   y = z;
