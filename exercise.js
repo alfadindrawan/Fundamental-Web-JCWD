@@ -52,3 +52,17 @@ for (let i = 2; i <= a; i++) {
   console.log(faktorial);
 }
 
+console.log("===========");
+
+// Soal 5
+let x = 20;
+let y = 0;
+let z = 1;
+
+for (let i = 0; i < x; i++) {
+  console.log(y);
+  let lanjut = y + z;
+  y = z;
+  z = lanjut;
+}
+
