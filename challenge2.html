@@ -1,0 +1,41 @@
+<script>
+  const productsName = ["Indomie Goreng", "Pepsodent", "Cheetos", "Sari Roti", "Chitato"];
+  const productsPrice = [3100, 1900, 11000, 9800, 4500];
+  const productsStock = [200, 125, 300, 100, 350];
+  let printProduct = "";
+
+  productsName.forEach((value, index) => {
+    printProduct += `${index + 1}. ${value}\n`;
+  });
+  let pilihan = prompt(`${printProduct} Masukkan item yang dipilih:`);
+  let hasil = 0;
+
+  productsName.forEach((value, index) => {
+    if (value.toLowerCase() === (pilihan || "").trim().toLowerCase()) {
+      hasil = `${pilihan} = ${productsPrice[index]} = ${productsStock[index]}`;
+    }
+  });
+
+  if (hasil) {
+    alert(hasil);
+  } else {
+    alert("Menu tidak ditemukan");
+  }
+  
+  //   const productsName = ["Indomie Goreng", "Pepsodent", "Cheetos", "Sari Roti"];
+  //   const productsPrice = [3100, 1900, 11000, 9800, 4500];
+  //   const productsStock = [200, 125, 300, 100, 350];
+
+  //   let pilih = prompt("Pilih menu:\n" + productsName.join("\n"));
+  //   let idx = productsName.indexOf(pilih);
+
+  //   if (idx !== -1) {
+  //     alert(
+  //       `Nama Produk= ${productsName[idx]}
+  //         Harga= ${productsPrice[idx]}
+  //         Stok= ${productsStock[idx]}`,
+  //     );
+  //   } else {
+  //     alert("Menu tidak ditemukan");
+  //   }
+</script>
