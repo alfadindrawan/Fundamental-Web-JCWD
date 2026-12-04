@@ -23,7 +23,7 @@ for (let i = 1; i <= 20; i++) {
   }
 }
 
-console.log("===========");
+console.log("Nomor 1");
 
 // Soal 2
 let n = 7;
@@ -39,10 +39,19 @@ for (let i = 2; i * i <= n; i++) {
   }
 }
 
-console.log("===========");
+console.log("Nomor 2");
 
 // Soal 3
+let m = 5;
+let total = 0;
 
+for (let i = 1; i <= m; i++) {
+  total += i;
+}
+
+console.log(total);
+
+console.log("Nomor 3");
 
 // Soal 4
 let a = 5;
@@ -53,7 +62,7 @@ for (let i = 2; i <= a; i++) {
   console.log(faktorial);
 }
 
-console.log("===========");
+console.log("Nomor 4");
 
 // Soal 5
 let number = 15;
@@ -66,4 +75,6 @@ for (let i = 0; i < number; i++) {
   y = z;
   z = lanjut;
 }
+
+console.log("Nomor 5");
 
