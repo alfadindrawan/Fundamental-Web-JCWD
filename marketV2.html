@@ -1,0 +1,101 @@
+<script>
+  //   const ProductsMarket = [
+  //     {
+  //       name: "Indomie",
+  //       price: 4100,
+  //       stock: 100,
+  //     },
+  //     {
+  //       name: "Sosis",
+  //       price: 9200,
+  //       stock: 80,
+  //     },
+  //     {
+  //       name: "Shampoo",
+  //       price: 25000,
+  //       stock: 35,
+  //     },
+  //   ];
+
+  //   let daftar = "";
+
+  //   ProductsMarket.forEach((item, index) => {
+  //     daftar += `${index + 1}. ${item.name} - Rp${item.price} (Stok: ${item.stock})\n`;
+  //   });
+
+  //   let pilih = prompt(`Daftar Belanja:\n ${daftar} \nPilih nomor:`);
+  //   let barang = ProductsMarket[pilih - 1];
+
+  //   if (!barang) {
+  //     alert("Nomor tidak ada.");
+  //   } else if (barang.stock === 0) {
+  //     alert(`${barang.name} habis!`);
+  //   } else {
+  //   let jumlahBeli = Number(prompt(`Mau beli ${barang.name} berapa? (Stok tersedia: ${barang.stock})`));
+
+  //   if (!jumlahBeli || jumlahBeli <= 0) {
+  //     alert("Jumlah beli tidak valid.");
+  //   } else if (jumlahBeli > barang.stock) {
+  //     alert(`Stok tidak cukup! Maksimal beli ${barang.stock}.`);
+  //   } else {
+  //     let totalHarga = jumlahBeli * barang.price;
+  //     barang.stock -= jumlahBeli; // Mengurangi stok setelah dibeli
+  //     alert(
+  //       `Ringkasan Belanja:\n` +
+  //       `Produk: ${barang.name}\n` +
+  //       `Jumlah: ${jumlahBeli} x Rp${barang.price}\n` +
+  //       `Total Bayar: Rp${totalHarga}\n` +
+  //       `Sisa Stok: ${barang.stock}`
+  //     );
+  //   }
+  // }
+
+  console.log("CARA KEDUA");
+
+  class Products {
+    constructor(name, price, stock) {
+      this.name = name;
+      this.price = price;
+      this.stock = stock;
+    }
+  }
+
+  const product = [
+    new Products("Indomie", 4200, 20),
+    new Products("Sosis", 12000, 100),
+    new Products("Shampoo", 25000, 120),
+  ];
+
+  let printProduct = "";
+
+  product.forEach((item, index) => {
+    printProduct += `${index + 1}. ${item?.name} Rp.${item?.price} (${item?.stock}) \n`;
+  });
+
+  // DO / DO WHILE
+
+  do {
+    var selectedProduct = prompt(
+      `${printProduct} \n Pilih produk yang dibeli: `,
+    );
+
+    if (selectedProduct < 1 || selectedProduct > product.length) {
+      alert("Produk tidak ada");
+    }
+  } while (selectedProduct < 1 || selectedProduct > product.length);
+  
+  let choosenProduct = product[selectedProduct - 1];
+
+  do {
+    var quantity = prompt('Input quantity')
+
+    if(quantity > choosenProduct.stock) alert('Insufficient product stock')
+  } while (quantity > choosenProduct.stock);
+
+  let totalPrice = quantity*choosenProduct.price
+  let sisaQuantity = choosenProduct.stock-quantity
+
+  alert(`
+    ${choosenProduct.name}: Sisa Stock: ${sisaQuantity} Total Price: ${quantity}x${choosenProduct.price} = Rp.${totalPrice.toLocaleString('id-ID')}
+  `)
+</script>
