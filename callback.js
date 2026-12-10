@@ -22,4 +22,4 @@ const printOut = sum(2,5,(cb) => {
 });
 console.log(printOut);
 
-// 
+
